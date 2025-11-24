@@ -1,0 +1,13 @@
+langchain
+python-dotenv
+langchain_community
+langchain-openai
+langchain_groq
+unicorn
+langserver[server]
+beautifulsoup4
+faiss-cpu
+pydantic
+langgraph
+ipython
+arxiv
